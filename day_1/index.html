@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Event Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onbeforeunload="return leavePage()">
+
+  <header id="head">
+    <h1 style="color: red;">Community Event Portal</h1>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#event">Events</a>
+      <a href="#reg">Register</a>
+      <a href="#map">Location</a>
+      <a href="#contact">Contact</a>
+      <a href="help.html" target="_blank">Help</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <div id="welcome">
+        <h2>Welcome to Our City Event Portal</h2>
+        <p>
+          Register for local events, check event details and stay connected with your community.
+          <span style="color: yellow; font-weight: bold;">Free entry for early visitors!</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="event">
+      <h2 class="title">Event Gallery</h2>
+
+      <table>
+        <caption>Recent Community Events</caption>
+        <tr>
+          <td>
+            <img src="https://via.placeholder.com/180" class="pic" alt="Music event" title="Music Fest" ondblclick="bigPic(this)">
+            <p>Music Fest</p>
+          </td>
+          <td>
+            <img src="https://via.placeholder.com/180" class="pic" alt="Food event" title="Food Fair" ondblclick="bigPic(this)">
+            <p>Food Fair</p>
+          </td>
+          <td>
+            <img src="https://via.placeholder.com/180" class="pic" alt="Sports event" title="Sports Day" ondblclick="bigPic(this)">
+            <p>Sports Day</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <img src="https://via.placeholder.com/180" class="pic" alt="Art event" title="Art Expo" ondblclick="bigPic(this)">
+            <p>Art Expo</p>
+          </td>
+          <td>
+            <img src="https://via.placeholder.com/180" class="pic" alt="Health camp" title="Health Camp" ondblclick="bigPic(this)">
+            <p>Health Camp</p>
+          </td>
+          <td>
+            <img src="https://via.placeholder.com/180" class="pic" alt="Tree event" title="Tree Plantation" ondblclick="bigPic(this)">
+            <p>Tree Plantation</p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="reg">
+      <h2 class="title">Event Registration</h2>
+
+      <form id="form">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required autofocus>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Phone</label>
+        <input type="text" id="phone" placeholder="Enter 10 digit number" onblur="checkPhone()" required>
+        <small id="phoneText"></small>
+
+        <label>Event Date</label>
+        <input type="date" id="date" required>
+
+        <label>Choose Event</label>
+        <select id="type" onchange="showFee()" required>
+          <option value="">Select event</option>
+          <option value="Music Fest">Music Fest</option>
+          <option value="Food Fair">Food Fair</option>
+          <option value="Sports Day">Sports Day</option>
+          <option value="Art Expo">Art Expo</option>
+        </select>
+
+        <p id="fee"></p>
+
+        <label>Message</label>
+        <textarea id="msg" placeholder="Write your message" onkeyup="countText()"></textarea>
+
+        <p>Characters: <span id="count">0</span></p>
+
+        <button type="button" class="btn" onclick="sendForm()">Submit</button>
+        <button type="button" class="btn2" onclick="clearData()">Clear Preferences</button>
+
+        <output id="out"></output>
+      </form>
+    </section>
+
+    <section id="video">
+      <h2 class="title">Event Video Invite</h2>
+
+      <video width="350" controls oncanplay="videoOk()">
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+
+      <p id="videoText"></p>
+    </section>
+
+    <section id="map">
+      <h2 class="title">Find Nearby Events</h2>
+      <button class="btn" onclick="findPlace()">Find My Location</button>
+      <p id="place"></p>
+    </section>
+
+    <section id="news">
+      <h2 class="title">Community Bulletin</h2>
+      <p>
+        Our city regularly conducts public events such as music shows, food festivals, sports days,
+        health camps and awareness programs. This portal helps residents easily register for events,
+        save their preferred event, watch event videos and find nearby event locations using browser
+        features.
+      </p>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <p>© 2026 Community Event Portal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
