@@ -1,0 +1,16 @@
+{
+  "name": "day_3_bootstrap_sass",
+  "version": "1.0.0",
+  "description": "Bootstrap 5 and Sass customization exercises",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "sass scss/custom.scss styles.css",
+    "dev": "sass --watch scss/custom.scss styles.css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  },
+  "devDependencies": {
+    "sass": "^1.77.4"
+  }
+}

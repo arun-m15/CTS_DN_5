@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CivicEvents - Bootstrap 5 & Sass Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </noscript>
+</head>
+<body class="custom-dashboard">
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark bg-gradient p-3 shadow-sm">
+    <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <a class="navbar-brand d-flex align-items-center fw-bold text-uppercase fs-4 text-primary" href="#">
+        <i class="bi bi-cpu-fill me-2 text-warning"></i> CivicHub
+      </a>
+      
+      <div class="d-flex flex-column flex-md-row align-items-center mt-2 mt-md-0">
+        <ul class="navbar-nav me-3 mb-2 mb-md-0 flex-row">
+          <li class="nav-item mx-2"><a class="nav-link active" href="#grid">Grids</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-white-50" href="#forms">Forms</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-white-50" href="#pricing">Pricing</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-white-50" href="#widgets">Interactive</a></li>
+        </ul>
+        
+        <form class="d-flex" role="search">
+          <div class="input-group">
+            <input class="form-control form-control-sm border-secondary bg-dark text-white" type="search" placeholder="Search resources..." aria-label="Search">
+            <button class="btn btn-sm btn-outline-warning" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid my-4 py-3">
+    <div class="row">
+      
+      <aside class="col-md-3 d-none d-md-block mb-4">
+        <div class="card border-0 shadow-sm p-3 bg-white">
+          <h5 class="fw-bold mb-3 text-secondary text-uppercase fs-6">Navigation Menu</h5>
+          <ul class="nav nav-pills flex-column mb-auto">
+            <li class="nav-item">
+              <a href="#" class="nav-link active mb-1">
+                <i class="bi bi-speedometer2 me-2"></i> Dashboard Overview
+              </a>
+            </li>
+            <li>
+              <a href="#grid" class="nav-link link-dark mb-1">
+                <i class="bi bi-grid-3x3-gap me-2"></i> Grid Demonstrator
+              </a>
+            </li>
+            <li>
+              <a href="#forms" class="nav-link link-dark mb-1">
+                <i class="bi bi-card-checklist me-2"></i> Form Utilities
+              </a>
+            </li>
+            <li>
+              <a href="#pricing" class="nav-link link-dark mb-1">
+                <i class="bi bi-credit-card me-2"></i> Pricing Layouts
+              </a>
+            </li>
+            <li>
+              <a href="#widgets" class="nav-link link-dark mb-1">
+                <i class="bi bi-sliders me-2"></i> Modals & Accordions
+              </a>
+            </li>
+          </ul>
+          
+          <hr>
+          
+          <div class="card text-center bg-light border-0 mt-2 p-2">
+            <div class="position-relative d-inline-block mx-auto mt-2">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" 
+                   class="rounded-circle border border-primary border-3" 
+                   style="width: 70px; height: 70px; object-fit: cover;" 
+                   alt="Profile Pic">
+              <span class="position-absolute bottom-0 end-0 translate-middle-y badge rounded-circle bg-success p-2 border border-white">
+                <span class="visually-hidden">Online</span>
+              </span>
+            </div>
+            <div class="card-body p-2">
+              <h6 class="card-title fw-bold mb-0">Sarah Jenkins</h6>
+              <p class="card-text text-muted small text-lowercase mb-2">admin@civichub.org</p>
+              <span class="badge bg-primary text-uppercase px-2 py-1">Super Admin</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="col-12 col-md-9">
+
+        <div class="bg-dark text-white rounded-4 p-4 p-md-5 mb-4 shadow-sm position-relative overflow-hidden">
+          <div class="position-relative z-1">
+            <span class="badge bg-warning text-dark text-uppercase fw-bold mb-2">Framework Sandbox</span>
+            <h1 class="display-4 fw-bold text-uppercase">Responsive Sandbox</h1>
+            <p class="lead text-white-50">This dashboard highlights custom compiled Bootstrap 5 Sass variables, responsive layouts, forms, buttons, and JS components.</p>
+            <button class="btn btn-primary btn-lg px-4 me-2 shadow" data-bs-toggle="modal" data-bs-target="#welcomeModal">
+              <i class="bi bi-info-circle-fill me-1"></i> Quick Tour
+            </button>
+            <button class="btn btn-outline-light btn-lg px-4">
+              Learn More
+            </button>
+          </div>
+        </div>
+
+        <section id="grid" class="mb-4">
+          <div class="card border-0 shadow-sm p-4 bg-white">
+            <h3 class="fw-bold mb-3"><i class="bi bi-layout-three-columns text-primary me-2"></i>Responsive Grid Showcase</h3>
+            <p class="text-muted small">Exercise 3.1: Stacks vertically on mobile (<span class="fw-bold text-danger">col-12</span>), two-per-row on tablets (<span class="fw-bold text-primary">col-md-6</span>), three-per-row on desktops (<span class="fw-bold text-success">col-lg-4</span>).</p>
+            
+            <div class="row g-3">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="p-3 bg-light border rounded text-center">
+                  <h5 class="fw-bold">Column A</h5>
+                  <p class="mb-0 text-muted">Adapts width automatically based on screen resolution breakpoints.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="p-3 bg-light border rounded text-center">
+                  <h5 class="fw-bold">Column B</h5>
+                  <p class="mb-0 text-muted">Adapts width automatically based on screen resolution breakpoints.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="p-3 bg-light border rounded text-center">
+                  <h5 class="fw-bold">Column C</h5>
+                  <p class="mb-0 text-muted">Adapts width automatically based on screen resolution breakpoints.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-top">
+              <h5 class="fw-bold mb-2">Column Alignment & Reordering</h5>
+              <p class="text-muted small">Exercise 5.1 & 5.2: Vertically centered row using <span class="badge bg-dark">align-items-center</span> and reordered columns.</p>
+              
+              <div class="row bg-light p-3 border rounded g-3 align-items-center justify-content-center" style="min-height: 120px;">
+                <div class="col-12 col-md-6 order-md-2 text-center text-md-start">
+                  <div class="p-3 bg-primary text-white rounded shadow-sm">
+                    <strong>Primary Box (First in HTML, Second on MD+)</strong>
+                    <p class="mb-0 small">Class: order-md-2</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 order-md-1 text-center text-md-start">
+                  <div class="p-3 bg-secondary text-white rounded shadow-sm">
+                    <strong>Secondary Box (Second in HTML, First on MD+)</strong>
+                    <p class="mb-0 small">Class: order-md-1</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-top">
+              <h5 class="fw-bold mb-2">Four-Column Layout (col-sm-3)</h5>
+              <div class="row g-2">
+                <div class="col-6 col-sm-3">
+                  <div class="p-2 bg-dark text-white rounded text-center small">Q1 Plan</div>
+                </div>
+                <div class="col-6 col-sm-3">
+                  <div class="p-2 bg-dark text-white rounded text-center small">Q2 Build</div>
+                </div>
+                <div class="col-6 col-sm-3">
+                  <div class="p-2 bg-dark text-white rounded text-center small">Q3 Launch</div>
+                </div>
+                <div class="col-6 col-sm-3">
+                  <div class="p-2 bg-dark text-white rounded text-center small">Q4 Report</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="forms" class="mb-4">
+          <div class="row g-3">
+            
+            <div class="col-12 col-lg-7">
+              <div class="card border-0 shadow-sm p-4 bg-white h-100">
+                <h3 class="fw-bold mb-3"><i class="bi bi-input-cursor-text text-primary me-2"></i>Event Registration</h3>
+                
+                <form>
+                  <div class="mb-3">
+                    <label for="formName" class="form-label fw-bold">Full Name</label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-person"></i></span>
+                      <input type="text" class="form-control" id="formName" placeholder="John Doe" required>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="formEmail" class="form-label fw-bold">Email address</label>
+                    <input type="email" class="form-control" id="formEmail" placeholder="name@example.com" required>
+                    <div class="form-text">We'll never share your email.</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="formEventSelect" class="form-label fw-bold">Select Gathering</label>
+                    <select class="form-select" id="formEventSelect">
+                      <option selected>Choose...</option>
+                      <option value="1">Music Festival</option>
+                      <option value="2">Charity Run</option>
+                      <option value="3">Tech Hackathon</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="checkAgree">
+                    <label class="form-check-label small" for="checkAgree">I agree to the terms and privacy regulations.</label>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group" role="group" aria-label="Action triggers">
+                      <button type="button" class="btn btn-outline-primary">Reset</button>
+                      <button type="button" class="btn btn-outline-secondary">Save Draft</button>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary px-4 shadow-sm">Submit Form</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-5">
+              <div class="card border-0 shadow-sm p-4 bg-white h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <h3 class="fw-bold mb-3"><i class="bi bi-shield-lock text-primary me-2"></i>Quick Login</h3>
+                  <p class="text-muted small">Exercise 8.2: Form styled using Floating Labels.</p>
+                  
+                  <form>
+                    <div class="form-floating mb-3">
+                      <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                      <label for="floatingInput">Email address</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                      <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                      <label for="floatingPassword">Password</label>
+                    </div>
+                    
+                    <div class="mb-3 d-flex justify-content-between align-items-center">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                        <label class="form-check-label small" for="flexCheckDefault">Remember me</label>
+                      </div>
+                      <a href="#" class="small text-decoration-none">Forgot password?</a>
+                    </div>
+                    
+                    <button class="w-100 btn btn-lg btn-primary shadow-sm" type="submit">Sign in</button>
+                  </form>
+                </div>
+
+                <div class="mt-4 pt-3 border-top text-center">
+                  <span class="text-muted small">Exercise 9.2: Checkbox Toggle Button Group</span>
+                  <div class="btn-group w-100 mt-2" role="group" aria-label="Basic checkbox toggle button group">
+                    <input type="checkbox" class="btn-check" id="btncheck1" checked autocomplete="off">
+                    <label class="btn-outline-primary btn btn-sm" for="btncheck1">Notifications</label>
+
+                    <input type="checkbox" class="btn-check" id="btncheck2" autocomplete="off">
+                    <label class="btn-outline-primary btn btn-sm" for="btncheck2">SMS Alerts</label>
+
+                    <input type="checkbox" class="btn-check" id="btncheck3" checked autocomplete="off">
+                    <label class="btn-outline-primary btn btn-sm" for="btncheck3">Weekly Newsletter</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="pricing" class="mb-4">
+          <div class="card border-0 shadow-sm p-4 bg-white">
+            <h3 class="fw-bold mb-3"><i class="bi bi-tags text-primary me-2"></i>Pricing Layout (Spacing Utilities)</h3>
+            <p class="text-muted small">Exercise 12.1 & 12.2: Apply padding (<span class="fw-bold text-success">p-2, py-5</span>) and margin (<span class="fw-bold text-success">m-3, mt-4</span>) to organize sections.</p>
+
+            <div class="row g-3 py-3">
+              <div class="col-12 col-md-4">
+                <div class="card text-center border-secondary h-100 shadow-sm rounded-4">
+                  <div class="card-header bg-light py-3 border-0">
+                    <h5 class="my-0 fw-bold text-uppercase fs-6">Community Pass</h5>
+                  </div>
+                  <div class="card-body py-4">
+                    <h4 class="card-title pricing-card-title fw-bold fs-2">Free</h4>
+                    <ul class="list-unstyled mt-3 mb-4 text-muted small">
+                      <li class="mb-2">Access to public events</li>
+                      <li class="mb-2">Standard seating</li>
+                      <li>Email notifications</li>
+                    </ul>
+                    <button type="button" class="w-100 btn btn-outline-primary rounded-pill">Sign up for free</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-4">
+                <div class="card text-center border-primary h-100 shadow-lg rounded-4 position-relative overflow-hidden">
+                  <div class="bg-primary text-white py-2 small fw-bold text-uppercase">Best Value</div>
+                  <div class="card-header bg-white py-3 border-0">
+                    <h5 class="my-0 fw-bold text-uppercase fs-6 text-primary">Civic Elite</h5>
+                  </div>
+                  <div class="card-body py-4">
+                    <h4 class="card-title pricing-card-title fw-bold fs-2">₹1,500 <span class="text-muted fs-6 fw-normal">/mo</span></h4>
+                    <ul class="list-unstyled mt-3 mb-4 text-muted small">
+                      <li class="mb-2">Priority event reservation</li>
+                      <li class="mb-2">VIP reserved front seats</li>
+                      <li class="mb-2">Dedicated support helpline</li>
+                      <li>Free guest entry passes</li>
+                    </ul>
+                    <button type="button" class="w-100 btn btn-primary rounded-pill shadow-sm">Get Elite Access</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-4">
+                <div class="card text-center border-secondary h-100 shadow-sm rounded-4">
+                  <div class="card-header bg-light py-3 border-0">
+                    <h5 class="my-0 fw-bold text-uppercase fs-6">Enterprise Hub</h5>
+                  </div>
+                  <div class="card-body py-4">
+                    <h4 class="card-title pricing-card-title fw-bold fs-2">Custom</h4>
+                    <ul class="list-unstyled mt-3 mb-4 text-muted small">
+                      <li class="mb-2">Unlimited registrations</li>
+                      <li class="mb-2">Custom hosting rights</li>
+                      <li>Full API database integrations</li>
+                    </ul>
+                    <button type="button" class="w-100 btn btn-outline-primary rounded-pill">Contact Sales</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="widgets" class="mb-4">
+          <div class="row g-3">
+            
+            <div class="col-12 col-lg-6">
+              <div class="card border-0 shadow-sm p-4 bg-white h-100">
+                <h3 class="fw-bold mb-3"><i class="bi bi-question-circle text-primary me-2"></i>Frequently Asked Questions</h3>
+                
+                <div class="accordion" id="faqAccordion">
+                  <div class="accordion-item border-0 border-bottom">
+                    <h2 class="accordion-header" id="headingOne">
+                      <button class="accordion-button collapsed fw-bold px-0 bg-transparent text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        How do I claim a refund for paid bookings?
+                      </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body px-0 text-muted small">
+                        Cancellations done at least 24 hours prior to the event start will receive a full refund directly to their source bank accounts. You can raise a request in the dashboard.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item border-0 border-bottom">
+                    <h2 class="accordion-header" id="headingTwo">
+                      <button class="accordion-button collapsed fw-bold px-0 bg-transparent text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Are registration details stored safely?
+                      </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body px-0 text-muted small">
+                        Yes, all user account and contact details are fully encrypted and stored securely in accordance with local data security guidelines.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="headingThree">
+                      <button class="accordion-button collapsed fw-bold px-0 bg-transparent text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Can I volunteer as an event organizer?
+                      </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body px-0 text-muted small">
+                        Absolutely! Complete the application form under the 'Careers' tab and our community coordinator will connect with you within 3 business days.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="card border-0 shadow-sm p-4 bg-white h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <h3 class="fw-bold mb-3"><i class="bi bi-newspaper text-primary me-2"></i>Latest Announcement</h3>
+                  
+                  <div class="d-flex align-items-start bg-light p-3 rounded border">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=150&q=80" 
+                         class="me-3 rounded shadow-sm" 
+                         style="width: 80px; height: 80px; object-fit: cover;" 
+                         alt="Speaker session">
+                    <div>
+                      <h6 class="fw-bold mb-1">Global Tech Meetup Schedule Released!</h6>
+                      <p class="mb-0 text-muted small">We are pleased to introduce our 2026 speaker lineup featuring leading experts in AI, database designs, and frontend development. Sessions are fully scheduled.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                  <span class="text-muted small">Exercise 17.2: Icon-only buttons</span>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-primary" title="Share via Email">
+                      <i class="bi bi-envelope"></i>
+                    </button>
+                    <button class="btn btn-outline-success" title="WhatsApp Share">
+                      <i class="bi bi-whatsapp"></i>
+                    </button>
+                    <button class="btn btn-outline-danger" title="Save Bookmark">
+                      <i class="bi bi-bookmark-heart"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+      </main>
+
+    </div>
+  </div>
+
+  <div class="modal fade" id="welcomeModal" tabindex="-1" aria-labelledby="welcomeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4">
+        <div class="modal-header bg-primary text-white border-0 py-3">
+          <h5 class="modal-title fw-bold" id="welcomeModalLabel">
+            <i class="bi bi-stars me-2"></i>Welcome to CivicHub Sandbox
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p>This modal is rendered dynamically using the Bootstrap 5 JavaScript plugin library. It includes details about the environment:</p>
+          <ul class="small text-muted mb-0">
+            <li>Custom Sass overrides for border-radius: <strong>0.75rem</strong>.</li>
+            <li>Custom compiled primary Indigo color code.</li>
+            <li>Fully responsive container breakpoints.</li>
+          </ul>
+        </div>
+        <div class="modal-footer border-0 p-3 bg-light rounded-bottom-4">
+          <button type="button" class="btn btn-secondary px-3 btn-sm" data-bs-toggle="modal" data-bs-target="#welcomeModal">Dismiss</button>
+          <button type="button" class="btn btn-primary px-3 btn-sm" data-bs-dismiss="modal">Explore Dashboard</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white py-3 mt-5 border-top border-secondary">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center">
+      <p class="mb-0 small text-white-50">© 2026 CivicHub Dashboard. Module 1 Bootstrap 5 Competency Sandbox.</p>
+      <div class="d-flex gap-3 mt-2 mt-sm-0">
+        <a href="#" class="text-white-50 fs-5" title="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white-50 fs-5" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="text-white-50 fs-5" title="Github"><i class="bi bi-github"></i></a>
+        <a href="#" class="text-white-50 fs-5" title="Linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

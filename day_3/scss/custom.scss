@@ -1,0 +1,22 @@
+$primary: #6366f1;
+$secondary: #4f46e5;
+$success: #10b981;
+$info: #06b6d4;
+$warning: #f59e0b;
+$danger: #f43f5e;
+$dark: #0f172a;
+$light: #f8fafc;
+
+$font-family-sans-serif: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+$border-radius: 0.75rem;
+$border-radius-sm: 0.4rem;
+$border-radius-lg: 1.25rem;
+$border-radius-pill: 50rem;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+.custom-dashboard {
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}

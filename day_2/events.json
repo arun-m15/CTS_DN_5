@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Acoustic Night & Music Fest",
+    "description": "An intimate evening with acoustic indie singer-songwriters under the stars.",
+    "category": "Music",
+    "location": "New York",
+    "date": "2026-06-15",
+    "seats": 12,
+    "maxSeats": 50,
+    "fee": 100
+  },
+  {
+    "id": 2,
+    "title": "Gourmet Street Food Fair",
+    "description": "Savor delicious culinary creations from top city chefs and food trucks.",
+    "category": "Food",
+    "location": "Chicago",
+    "date": "2026-06-20",
+    "seats": 35,
+    "maxSeats": 100,
+    "fee": 50
+  },
+  {
+    "id": 3,
+    "title": "Championship Sports Day",
+    "description": "Engage in competitive track and field events, friendly matches and tournaments.",
+    "category": "Sports",
+    "location": "Los Angeles",
+    "date": "2026-07-05",
+    "seats": 0,
+    "maxSeats": 40,
+    "fee": 80
+  },
+  {
+    "id": 4,
+    "title": "Modern Art & Painting Expo",
+    "description": "Browse stunning original artwork by local contemporary visual artists.",
+    "category": "Art",
+    "location": "New York",
+    "date": "2026-07-12",
+    "seats": 25,
+    "maxSeats": 30,
+    "fee": 60
+  },
+  {
+    "id": 5,
+    "title": "Classical Jazz & Blues Evening",
+    "description": "Enjoy the smooth, soulful melodies of world-class jazz musicians.",
+    "category": "Music",
+    "location": "Los Angeles",
+    "date": "2026-05-10",
+    "seats": 8,
+    "maxSeats": 60,
+    "fee": 120
+  },
+  {
+    "id": 6,
+    "title": "International Baking Workshop",
+    "description": "Learn the professional secrets of baking breads, pastries, and French cakes.",
+    "category": "Food",
+    "location": "Chicago",
+    "date": "2026-08-01",
+    "seats": 15,
+    "maxSeats": 15,
+    "fee": 75
+  }
+]
